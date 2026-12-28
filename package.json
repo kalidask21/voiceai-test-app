@@ -1,0 +1,29 @@
+{
+  "name": "voiceai-test-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3001",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3001",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "setup:local": "node scripts/setup-local.mjs",
+    "speech:local": "node scripts/speech-local.mjs",
+    "benchmark": "node --import tsx scripts/benchmark.ts",
+    "test:integration": "node --import tsx scripts/smoke-test.ts"
+  },
+  "dependencies": {
+    "lucide-react": "1.96.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "7.1.2"
+  }
+}
